@@ -8,7 +8,7 @@
 
 ***
 
-> Client<br>
+> [Client](https://github.com/liam-gen/discord.easy.js/wiki/Client)<br>
 > > Functions<br>
 > > Events
 
