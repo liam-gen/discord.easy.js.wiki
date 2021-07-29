@@ -4,7 +4,7 @@
 
 [send](#sendcontent)<br>
 [sendEmbed](#sendembedtitle-description-footer-color-fields)<br>
-errorMessage<br>
+[errorMessage](errormessage-errorcontent)<br>
 makeSay<br>
 makeKick<br>
 makeBan<br>
@@ -35,3 +35,9 @@ translate
 | footer | String | yes | none | Define the footer of embed |
 | color | Color | yes | #fff | Define the color of embed |
 | fields | JSON | yes | none | Add fields to embed |
+
+### .errorMessage(error_content)
+
+| PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
+| ------|-----|-----|-----|-----|
+| error_content | String | no | none | Return error embed |
