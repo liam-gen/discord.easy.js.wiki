@@ -3,7 +3,7 @@
 ### Functions
 
 [send](#sendcontent)<br>
-sendEmbed<br>
+[sendEmbed]()<br>
 errorMessage<br>
 makeSay<br>
 makeKick<br>
