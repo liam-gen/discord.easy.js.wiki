@@ -1,4 +1,4 @@
-## Client
+## Message
 
 ### Functions
 
@@ -16,6 +16,5 @@ setLanguage<br>
 setPrefix<br>
 translate
 
-### Events
-message<br>
-start
+### Propreties
+- Soon ...
