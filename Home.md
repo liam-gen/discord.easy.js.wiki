@@ -1,0 +1,17 @@
+# Welcome to the discord.easy.js wiki!
+
+
+![](https://camo.githubusercontent.com/84c2e110987725882add5fae45ffc30ea741d5eddf0447d33277ae20eb762620/68747470733a2f2f646973636f7264656173796a732e79756b6f726c2e7265706c2e636f2f7075626c69632f6173736574732f62616e6e65722e706e67)
+
+### discord.easy.js is a library using discord.js and nodejs to code your bot more easily
+
+
+***
+
+> Client<br>
+> > Functions<br>
+> > Events
+
+> Message<br>
+> > Functions<br>
+> > Propreties
