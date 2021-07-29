@@ -12,6 +12,6 @@
 > > Functions<br>
 > > Events
 
-> Message<br>
+> [Message](https://github.com/liam-gen/discord.easy.js/wiki/Message)<br>
 > > Functions<br>
 > > Propreties
