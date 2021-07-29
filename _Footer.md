@@ -1,0 +1,1 @@
+Copyrights &copy; liamgen - discord.easy.js - 2021
