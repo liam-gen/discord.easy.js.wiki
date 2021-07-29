@@ -14,4 +14,4 @@
 
 > [Message](https://github.com/liam-gen/discord.easy.js/wiki/Message)<br>
 > > [Functions](https://github.com/liam-gen/discord.easy.js/wiki/Message#functions)<br>
-> > [Propreties](https://github.com/liam-gen/discord.easy.js/wiki/Message#propreties]
+> > [Propreties](https://github.com/liam-gen/discord.easy.js/wiki/Message#propreties)
