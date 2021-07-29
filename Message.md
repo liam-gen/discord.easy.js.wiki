@@ -5,7 +5,7 @@
 [send](#sendcontent)<br>
 [sendEmbed](#sendembedtitle-description-footer-color-fields)<br>
 [errorMessage](#errormessageerror_content)<br>
-makeSay<br>
+[makeSay](#makesay)<br>
 makeKick<br>
 makeBan<br>
 makeStartGiveaway<br>
@@ -41,3 +41,12 @@ translate
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
 | error_content | String | no | none | Return error embed |
+
+### .makeSay(noArgsMsg)
+
+| PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
+| ------|-----|-----|-----|-----|
+| noArgsMsg | String | yes | :x: You must fill in arguments. | Return this message if no argument is given
+
+### .makeKick()
+In progress ...
