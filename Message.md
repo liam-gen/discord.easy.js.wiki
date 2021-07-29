@@ -18,3 +18,10 @@ translate
 
 ### Propreties
 - Soon ...
+
+***
+### .send(content)
+
+| PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
+| ------|-----|-----|-----|-----|
+| content | String | no | ' '| Send a message to a channel |
