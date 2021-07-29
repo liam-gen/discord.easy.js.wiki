@@ -4,7 +4,7 @@
 
 [send](#sendcontent)<br>
 [sendEmbed](#sendembedtitle-description-footer-color-fields)<br>
-[errorMessage](errormessageerror_content)<br>
+[errorMessage](#errormessageerror_content)<br>
 makeSay<br>
 makeKick<br>
 makeBan<br>
