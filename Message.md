@@ -2,7 +2,7 @@
 
 ### Functions
 
-send<br>
+[send](#sendcontent)<br>
 sendEmbed<br>
 errorMessage<br>
 makeSay<br>
