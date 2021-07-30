@@ -7,10 +7,10 @@ const Client = new Discord.Bot(lang, prefix)
 ### Functions
 
 [constructor](#constructorlang-prefix)<br>
-[login]()<br>
-[logout]()<br>
-[on]()<br>
-[setStatus]()
+[login](#logintoken)<br>
+[logout](#logout)<br>
+[on](#onaction-callback)<br>
+[setStatus](#setstatustext)
 
 ### Events
 
