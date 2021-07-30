@@ -105,5 +105,5 @@ translate
 
 
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION | SORTIE |
-| ------|-----|-----|-----|-----|
-| language | String  | no | none | Check if the language exists | [Boolean](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Boolean) |
+| ------|-----|-----|-----|-----|-----|
+| language | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String)| no | none | Check if the language exists | [Boolean](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Boolean) |
