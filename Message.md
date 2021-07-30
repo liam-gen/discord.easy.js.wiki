@@ -80,3 +80,12 @@ translate
 | ------|-----|-----|-----|-----|
 | permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | none | Check if a user has this permission |
 | doneMsg | String | yes | I started a giveaway in the channel $channel | Send a message when the giveaway is start | 
+
+***
+
+### .makeRerollGiveaway(permission, doneMsg)
+
+| PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
+| ------|-----|-----|-----|-----|
+| permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | none | Check if a user has this permission |
+| doneMsg | String | yes | Giveaway rerolled! | Send a message when the giveaway is reroll | 
