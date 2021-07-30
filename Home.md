@@ -9,8 +9,8 @@
 ***
 
 > [Client](https://github.com/liam-gen/discord.easy.js/wiki/Client)<br>
-> > Functions<br>
-> > Events
+> > [Functions](https://github.com/liam-gen/discord.easy.js/wiki/Client#functions)<br>
+> > [Events](https://github.com/liam-gen/discord.easy.js/wiki/Client#events)
 
 > [Message](https://github.com/liam-gen/discord.easy.js/wiki/Message)<br>
 > > [Functions](https://github.com/liam-gen/discord.easy.js/wiki/Message#functions)<br>
