@@ -36,7 +36,7 @@ translate
 | description | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String) | yes | none | Define the description of embed |
 | footer | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String) | yes | none | Define the footer of embed |
 | color | Color | yes | #fff | Define the color of embed |
-| fields | JSON | yes | none | Add fields to embed |
+| fields | [JSON](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Json) | yes | none | Add fields to embed |
 
 ***
 
