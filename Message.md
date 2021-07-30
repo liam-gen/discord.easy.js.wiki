@@ -7,7 +7,7 @@
 [errorMessage](#errormessageerror_content)<br>
 [makeSay](#makesay)<br>
 [makeKick](#makekickkickmessage-permission)<br>
-makeBan<br>
+[makeBan](#makebanbanmessage-permission)<br>
 makeStartGiveaway<br>
 makeRerollGiveaway<br>
 makeEndGiveaway<br>
