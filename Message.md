@@ -8,7 +8,7 @@
 [makeSay](#makesay)<br>
 [makeKick](#makekickkickmessage-permission)<br>
 [makeBan](#makebanbanmessage-permission)<br>
-makeStartGiveaway<br>
+[makeStartGiveaway](#makestartgiveawaypermission-donemsg)<br>
 makeRerollGiveaway<br>
 makeEndGiveaway<br>
 isSupportedLanguage<br>
