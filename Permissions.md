@@ -1,0 +1,33 @@
+# **Permission**
+
+- #### `ADMINISTRATOR` (_implicitly has all permissions, and bypasses all channel overwrites_)
+- #### `CREATE_INSTANT_INVITE` (_create invitations to the guild_)
+- #### `KICK_MEMBERS`
+- #### `BAN_MEMBERS`
+- #### `MANAGE_CHANNELS` (_edit and reorder channels_)
+- #### `MANAGE_GUILD` (_edit the guild information, region, etc._)
+- #### `ADD_REACTIONS` (_add new reactions to messages_)
+- #### `VIEW_AUDIT_LOG`
+- #### `PRIORITY_SPEAKER`
+- #### `STREAM`
+- #### `VIEW_CHANNEL`
+- #### `SEND_MESSAGES`
+- #### `SEND_TTS_MESSAGES`
+- #### `MANAGE_MESSAGES` (_delete messages and reactions_)
+- #### `EMBED_LINKS` (_links posted will have a preview embedded_)
+- #### `ATTACH_FILES`
+- #### `READ_MESSAGE_HISTORY` (_view messages that were posted prior to opening Discord_)
+- #### `MENTION_EVERYONE`
+- #### `USE_EXTERNAL_EMOJIS` (_use emojis from different guilds_)
+- #### `VIEW_GUILD_INSIGHTS`
+- #### `CONNECT` (_connect to a voice channel_)
+- #### `SPEAK` (_speak in a voice channel_)
+- #### `MUTE_MEMBERS` (_mute members across all voice channels_)
+- #### `DEAFEN_MEMBERS` (_deafen members across all voice channels_)
+- #### `MOVE_MEMBERS` (_move members between voice channels_)
+- #### `USE_VAD` (_use voice activity detection_)
+- #### `CHANGE_NICKNAME`
+- #### `MANAGE_NICKNAMES` (_change other members' nicknames_)
+- #### `MANAGE_ROLES`
+- #### `MANAGE_WEBHOOKS`
+- #### `MANAGE_EMOJIS`
