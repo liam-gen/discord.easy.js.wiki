@@ -6,7 +6,7 @@
 [sendEmbed](#sendembedtitle-description-footer-color-fields)<br>
 [errorMessage](#errormessageerror_content)<br>
 [makeSay](#makesay)<br>
-makeKick<br>
+[makeKick](#makekickkickmessage-permission)<br>
 makeBan<br>
 makeStartGiveaway<br>
 makeRerollGiveaway<br>
