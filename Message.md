@@ -53,4 +53,4 @@ translate
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
 | kickMessage | String | yes | I have kicked $user | Send a message when the user is kicked |
-| permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | KICK_MEMBERS | Check if a user has this permission |
+| permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | [KICK_MEMBERS](https://github.com/liam-gen/discord.easy.js/wiki/Permissions#kick_members) | Check if a user has this permission |
