@@ -13,8 +13,8 @@
 [makeEndGiveaway](#makeendgiveawaypermission-donemsg)<br>
 [isSupportedLanguage](#issupportedlanguagelanguage)<br>
 [setLanguage](#setlanguagelanguage)<br>
-setPrefix<br>
-translate
+[setPrefix](#setprefixprefix)<br>
+[translate](#translate)
 
 ### Propreties
 - Soon ...
@@ -115,3 +115,19 @@ translate
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
 | language | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String)| no | none | Set the bot language |
+
+***
+
+### .setPrefix(prefix)
+
+| PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION | MAX CHARACTERS |
+| ------|-----|-----|-----|-----|-----|
+| prefix | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String)| no | none | Set the bot prefix | 3 |
+
+***
+
+### .translate()
+
+| DESCRIPTION |
+| ------|
+|Translate the given text. Argument 1: from. Argument 2: to. Argument 3 to character limitation: text to translate|
