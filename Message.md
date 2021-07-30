@@ -12,7 +12,7 @@
 [makeRerollGiveaway](#makererollgiveawaypermission-donemsg)<br>
 [makeEndGiveaway](#makeendgiveawaypermission-donemsg)<br>
 [isSupportedLanguage](#issupportedlanguagelanguage)<br>
-setLanguage<br>
+[setLanguage](#setlanguagelanguage)<br>
 setPrefix<br>
 translate
 
