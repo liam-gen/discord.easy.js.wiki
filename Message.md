@@ -10,7 +10,7 @@
 [makeBan](#makebanbanmessage-permission)<br>
 [makeStartGiveaway](#makestartgiveawaypermission-donemsg)<br>
 [makeRerollGiveaway](#makererollgiveawaypermission-donemsg)<br>
-makeEndGiveaway<br>
+[makeEndGiveaway](#makeendgiveawaypermission-donemsg)<br>
 isSupportedLanguage<br>
 setLanguage<br>
 setPrefix<br>
@@ -89,3 +89,13 @@ translate
 | ------|-----|-----|-----|-----|
 | permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | none | Check if a user has this permission |
 | doneMsg | String | yes | Giveaway rerolled! | Send a message when the giveaway is reroll | 
+
+
+***
+
+### .makeEndGiveaway(permission, doneMsg)
+
+| PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
+| ------|-----|-----|-----|-----|
+| permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | none | Check if a user has this permission |
+| doneMsg | String | yes | Giveaway will end in less than $time seconds... | Send a message when the giveaway is end | 
