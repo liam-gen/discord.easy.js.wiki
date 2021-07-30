@@ -11,7 +11,7 @@
 [makeStartGiveaway](#makestartgiveawaypermission-donemsg)<br>
 [makeRerollGiveaway](#makererollgiveawaypermission-donemsg)<br>
 [makeEndGiveaway](#makeendgiveawaypermission-donemsg)<br>
-isSupportedLanguage<br>
+[isSupportedLanguage](#issupportedlanguagelanguage)<br>
 setLanguage<br>
 setPrefix<br>
 translate
