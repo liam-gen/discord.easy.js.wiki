@@ -24,7 +24,7 @@ translate
 
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
-| content | String | no | none | Send a message to a channel |
+| content | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String)| no | none | Send a message to a channel |
 
 ***
 
@@ -32,9 +32,9 @@ translate
 
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
-| title | String | yes | none | Define the title of embed |
-| description | String | yes | none | Define the description of embed |
-| footer | String | yes | none | Define the footer of embed |
+| title | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String)| yes | none | Define the title of embed |
+| description | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String) | yes | none | Define the description of embed |
+| footer | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String) | yes | none | Define the footer of embed |
 | color | Color | yes | #fff | Define the color of embed |
 | fields | JSON | yes | none | Add fields to embed |
 
@@ -44,7 +44,7 @@ translate
 
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
-| error_content | String | no | none | Return error embed |
+| error_content | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String) | no | none | Return error embed |
 
 ***
 
@@ -52,7 +52,7 @@ translate
 
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
-| noArgsMsg | String | yes | :x: You must fill in arguments. | Return this message if no argument is given
+| noArgsMsg | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String) | yes | :x: You must fill in arguments. | Return this message if no argument is given
 
 ***
 
@@ -60,7 +60,7 @@ translate
 
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
-| kickMessage | String | yes | I have kicked $user | Send a message when the user is kicked |
+| kickMessage | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String) | yes | I have kicked $user | Send a message when the user is kicked |
 | permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | [KICK_MEMBERS](https://github.com/liam-gen/discord.easy.js/wiki/Permissions#kick_members) | Check if a user has this permission |
 
 ***
@@ -69,7 +69,7 @@ translate
 
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
-| banMessage | String | yes | I have banned $user | Send a message when the user is banned |
+| banMessage | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String) | yes | I have banned $user | Send a message when the user is banned |
 | permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | [BAN_MEMBERS](https://github.com/liam-gen/discord.easy.js/wiki/Permissions#ban_members) | Check if a user has this permission |
 
 ***
@@ -79,7 +79,7 @@ translate
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
 | permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | none | Check if a user has this permission |
-| doneMsg | String | yes | I started a giveaway in the channel $channel | Send a message when the giveaway is start | 
+| doneMsg | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String) | yes | I started a giveaway in the channel $channel | Send a message when the giveaway is start | 
 
 ***
 
@@ -88,8 +88,7 @@ translate
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
 | permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | none | Check if a user has this permission |
-| doneMsg | String | yes | Giveaway rerolled! | Send a message when the giveaway is reroll | 
-
+| doneMsg | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String) | yes | Giveaway rerolled! | Send a message when the giveaway is reroll | 
 
 ***
 
@@ -98,4 +97,13 @@ translate
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
 | permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | none | Check if a user has this permission |
-| doneMsg | String | yes | Giveaway will end in less than $time seconds... | Send a message when the giveaway is end | 
+| doneMsg | [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String) | yes | Giveaway will end in less than $time seconds... | Send a message when the giveaway is end | 
+
+***
+
+### .isSupportedLanguage(language)
+
+
+| PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION | SORTIE |
+| ------|-----|-----|-----|-----|
+| language | String  | no | none | Check if the language exists | [Boolean](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Boolean) |
