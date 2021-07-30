@@ -9,7 +9,7 @@
 [makeKick](#makekickkickmessage-permission)<br>
 [makeBan](#makebanbanmessage-permission)<br>
 [makeStartGiveaway](#makestartgiveawaypermission-donemsg)<br>
-makeRerollGiveaway<br>
+[makeRerollGiveaway](#makererollgiveawaypermission-donemsg)<br>
 makeEndGiveaway<br>
 isSupportedLanguage<br>
 setLanguage<br>
