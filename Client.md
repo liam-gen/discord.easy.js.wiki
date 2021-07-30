@@ -1,4 +1,3 @@
-## Client
 
 ```js
 const Client = new Discord.Bot(lang, prefix)
@@ -59,3 +58,27 @@ const Client = new Discord.Bot(lang, prefix)
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
 | text | String | no | none | Set the bot's status |
+
+***
+
+## Events
+
+***
+
+### message
+
+| OPTIONS| DESCRIPTION |
+|-----|----- |
+| message | Return the sent message |
+| auhtor | Return the author of the sent message message |
+| channel | Return the channel of the sent message |
+| args | Return the arguments of the send message. Example: ('hello', 'how', 'are', you' '?')
+| command | Returns the command used. Example: `ping` |
+
+***
+
+### start
+
+| OPTIONS| DESCRIPTION |
+|-----|----- |
+| client | Return the bot's client |
