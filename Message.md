@@ -48,5 +48,9 @@ translate
 | ------|-----|-----|-----|-----|
 | noArgsMsg | String | yes | :x: You must fill in arguments. | Return this message if no argument is given
 
-### .makeKick()
-In progress ...
+### .makeKick(kickMessage, permission)
+
+| PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
+| ------|-----|-----|-----|-----|
+| kickMessage | String | yes | I have kicked $user | Send a message when the user is kicked |
+| permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | KICK_MEMBERS | Check if a user has this permission |
