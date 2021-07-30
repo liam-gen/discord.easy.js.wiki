@@ -26,6 +26,8 @@ translate
 | ------|-----|-----|-----|-----|
 | content | String | no | none | Send a message to a channel |
 
+***
+
 ### .sendEmbed(title, description, footer, color, fields)<br>
 
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
@@ -36,17 +38,23 @@ translate
 | color | Color | yes | #fff | Define the color of embed |
 | fields | JSON | yes | none | Add fields to embed |
 
+***
+
 ### .errorMessage(error_content)
 
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
 | error_content | String | no | none | Return error embed |
 
+***
+
 ### .makeSay(noArgsMsg)
 
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
 | noArgsMsg | String | yes | :x: You must fill in arguments. | Return this message if no argument is given
+
+***
 
 ### .makeKick(kickMessage, permission)
 
@@ -55,9 +63,20 @@ translate
 | kickMessage | String | yes | I have kicked $user | Send a message when the user is kicked |
 | permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | [KICK_MEMBERS](https://github.com/liam-gen/discord.easy.js/wiki/Permissions#kick_members) | Check if a user has this permission |
 
+***
+
 ### .makeBan(banMessage, permission)
 
 | PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
 | ------|-----|-----|-----|-----|
 | banMessage | String | yes | I have banned $user | Send a message when the user is banned |
 | permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | [BAN_MEMBERS](https://github.com/liam-gen/discord.easy.js/wiki/Permissions#ban_members) | Check if a user has this permission |
+
+***
+
+### .makeStartGiveaway(permission, doneMsg)
+
+| PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
+| ------|-----|-----|-----|-----|
+| permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | none | Check if a user has this permission |
+| doneMsg | String | yes | I started a giveaway in the channel $channel | Send a message when the giveaway is start | 
