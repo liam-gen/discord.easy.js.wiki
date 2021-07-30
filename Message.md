@@ -54,3 +54,10 @@ translate
 | ------|-----|-----|-----|-----|
 | kickMessage | String | yes | I have kicked $user | Send a message when the user is kicked |
 | permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | [KICK_MEMBERS](https://github.com/liam-gen/discord.easy.js/wiki/Permissions#kick_members) | Check if a user has this permission |
+
+### .makeBan(banMessage, permission)
+
+| PARAMETER | TYPE | OPTIONAL | DEFAULT | DESCRIPTION |
+| ------|-----|-----|-----|-----|
+| banMessage | String | yes | I have banned $user | Send a message when the user is banned |
+| permission | [Permission](https://github.com/liam-gen/discord.easy.js/wiki/Permissions) | yes | [BAN_MEMBERS](https://github.com/liam-gen/discord.easy.js/wiki/Permissions#ban_members) | Check if a user has this permission |
